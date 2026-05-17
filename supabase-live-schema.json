@@ -1,0 +1,4880 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "",
+    "title": "standard public schema",
+    "version": "14.1"
+  },
+  "host": "fvtzpqfeetkgxosevpud.supabase.co:443",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json",
+    "application/vnd.pgrst.object+json;nulls=stripped",
+    "application/vnd.pgrst.object+json",
+    "text/csv"
+  ],
+  "produces": [
+    "application/json",
+    "application/vnd.pgrst.object+json;nulls=stripped",
+    "application/vnd.pgrst.object+json",
+    "text/csv"
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "produces": [
+          "application/openapi+json",
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "summary": "OpenAPI description (this document)",
+        "tags": [
+          "Introspection"
+        ]
+      }
+    },
+    "/job_requirements": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.positions"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.salary"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.experience"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.skills"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.assigned_recruiter_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.candidates_submitted"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.interviews_scheduled"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.offers"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.joinings"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/job_requirements"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "job_requirements"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.job_requirements"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "job_requirements"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.positions"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.salary"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.experience"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.skills"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.assigned_recruiter_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.candidates_submitted"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.interviews_scheduled"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.offers"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.joinings"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "job_requirements"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.positions"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.salary"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.experience"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.skills"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.assigned_recruiter_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.candidates_submitted"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.interviews_scheduled"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.offers"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.joinings"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.job_requirements.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.job_requirements"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "job_requirements"
+        ]
+      }
+    },
+    "/commission_rules": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.bdm_role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.min_revenue"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.max_revenue"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.commission_rate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.is_active"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/commission_rules"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "commission_rules"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.commission_rules"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "commission_rules"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.bdm_role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.min_revenue"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.max_revenue"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.commission_rate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.is_active"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "commission_rules"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.bdm_role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.min_revenue"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.max_revenue"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.commission_rate"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.is_active"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.commission_rules.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.commission_rules"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "commission_rules"
+        ]
+      }
+    },
+    "/leads": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.leads.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.company_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.industry"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.hr_contact_person"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.notes"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.updated_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.service_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.budget"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.priority"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.preferred_contact_method"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.expected_timeline"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.service_category"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.created_from"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/leads"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "leads"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.leads"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "leads"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.leads.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.company_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.industry"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.hr_contact_person"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.notes"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.updated_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.service_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.budget"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.priority"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.preferred_contact_method"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.expected_timeline"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.service_category"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.created_from"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "leads"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.leads.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.company_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.industry"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.hr_contact_person"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.source"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.notes"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.updated_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.service_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.budget"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.priority"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.preferred_contact_method"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.expected_timeline"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.service_category"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.leads.created_from"
+          },
+          {
+            "$ref": "#/parameters/body.leads"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "leads"
+        ]
+      }
+    },
+    "/jobs": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.jobs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.assigned_recruiter_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.experience_min"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.experience_max"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.salary_min"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.salary_max"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/jobs"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "jobs"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.jobs"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "jobs"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.jobs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.assigned_recruiter_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.experience_min"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.experience_max"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.salary_min"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.salary_max"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "jobs"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.jobs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.assigned_recruiter_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.experience_min"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.experience_max"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.salary_min"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.salary_max"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.jobs.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.jobs"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "jobs"
+        ]
+      }
+    },
+    "/clients": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clients.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.company_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.industry"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.hr_contact_person"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.credit_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.pricing_model"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.commission_percentage"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_start_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_expiry_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/clients"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "clients"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.clients"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "clients"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clients.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.company_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.industry"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.hr_contact_person"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.credit_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.pricing_model"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.commission_percentage"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_start_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_expiry_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "clients"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clients.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.company_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.industry"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.hr_contact_person"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.credit_period"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.pricing_model"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.commission_percentage"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_start_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.mou_expiry_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clients.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.clients"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "clients"
+        ]
+      }
+    },
+    "/candidates": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.candidates.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.current_company"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.current_position"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.experience_years"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.skills"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.resume_url"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/candidates"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "candidates"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.candidates"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "candidates"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.candidates.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.current_company"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.current_position"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.experience_years"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.skills"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.resume_url"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "candidates"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.candidates.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.current_company"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.current_position"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.experience_years"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.skills"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.resume_url"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.candidates.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.candidates"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "candidates"
+        ]
+      }
+    },
+    "/recruiters": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.specialization"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.experience_years"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.submissions"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.interviews"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.offers"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.joinings"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.active_jobs"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/recruiters"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "recruiters"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.recruiters"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "recruiters"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.specialization"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.experience_years"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.submissions"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.interviews"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.offers"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.joinings"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.active_jobs"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "recruiters"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.specialization"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.experience_years"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.location"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.submissions"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.interviews"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.offers"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.joinings"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.active_jobs"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.recruiters.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.recruiters"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "recruiters"
+        ]
+      }
+    },
+    "/invoices": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.invoices.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.invoice_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.amount"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.due_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.paid_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/invoices"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "invoices"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.invoices"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "invoices"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.invoices.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.invoice_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.amount"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.due_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.paid_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "invoices"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.invoices.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.invoice_number"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.amount"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.due_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.paid_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.invoices.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.invoices"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "invoices"
+        ]
+      }
+    },
+    "/users": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.avatar_url"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/users"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "users"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.users"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "users"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.avatar_url"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "users"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.email"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.phone"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.avatar_url"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.users"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "users"
+        ]
+      }
+    },
+    "/follow_ups": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.due_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.completed"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.lead_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.job_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/follow_ups"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "follow_ups"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.follow_ups"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "follow_ups"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.due_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.completed"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.lead_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.job_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "follow_ups"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.due_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.completed"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.assigned_bdm_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.client_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.lead_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.job_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.follow_ups.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.follow_ups"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "follow_ups"
+        ]
+      }
+    },
+    "/system_config": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.system_config.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.key"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.value"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.category"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.is_active"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.updated_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/system_config"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "system_config"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.system_config"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "system_config"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.system_config.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.key"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.value"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.category"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.is_active"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.updated_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "system_config"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.system_config.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.key"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.value"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.description"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.category"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.is_active"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.system_config.updated_at"
+          },
+          {
+            "$ref": "#/parameters/body.system_config"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "system_config"
+        ]
+      }
+    },
+    "/alerts": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.alerts.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.severity"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.read"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.related_entity_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.related_entity_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/alerts"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "alerts"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.alerts"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "alerts"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.alerts.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.severity"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.read"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.related_entity_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.related_entity_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "alerts"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.alerts.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.title"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.message"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.severity"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.read"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.related_entity_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.related_entity_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.alerts.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.alerts"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "alerts"
+        ]
+      }
+    },
+    "/audit_logs": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.action"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.module"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.entity_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.entity_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.old_values"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.new_values"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.ip_address"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.user_agent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/audit_logs"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "audit_logs"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.audit_logs"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "audit_logs"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.action"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.module"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.entity_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.entity_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.old_values"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.new_values"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.ip_address"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.user_agent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "audit_logs"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.action"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.module"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.entity_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.entity_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.old_values"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.new_values"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.ip_address"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.user_agent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.audit_logs.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.audit_logs"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "audit_logs"
+        ]
+      }
+    },
+    "/rpc/is_admin": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_admin"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_admin"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "job_requirements": {
+      "required": [
+        "id",
+        "client_id",
+        "title",
+        "positions"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "client_id": {
+          "description": "Note:\nThis is a Foreign Key to `clients.id`.<fk table='clients' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "title": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "description": {
+          "format": "text",
+          "type": "string"
+        },
+        "status": {
+          "default": "open",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "positions": {
+          "default": 1,
+          "format": "integer",
+          "type": "integer"
+        },
+        "salary": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "location": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "experience": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "skills": {
+          "format": "text[]",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "assigned_recruiter_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.id`.<fk table='users' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "candidates_submitted": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "interviews_scheduled": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "offers": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "joinings": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "commission_rules": {
+      "required": [
+        "id",
+        "bdm_role",
+        "commission_rate"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "bdm_role": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "min_revenue": {
+          "default": 0,
+          "format": "numeric",
+          "type": "number"
+        },
+        "max_revenue": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "commission_rate": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "is_active": {
+          "default": true,
+          "format": "boolean",
+          "type": "boolean"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "leads": {
+      "required": [
+        "id",
+        "company_name"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "company_name": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "industry": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "location": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "hr_contact_person": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "phone": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "email": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "status": {
+          "default": "new",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "assigned_bdm_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.id`.<fk table='users' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "source": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "notes": {
+          "format": "text",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "service_type": {
+          "description": "Type of service the lead is interested in (SEO, Digital Marketing, etc.)",
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "budget": {
+          "description": "Estimated budget for the service",
+          "format": "numeric",
+          "type": "number"
+        },
+        "priority": {
+          "default": "medium",
+          "description": "Lead priority level for follow-up",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "preferred_contact_method": {
+          "default": "email",
+          "description": "Preferred method of contact for the lead",
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "expected_timeline": {
+          "description": "Expected timeline for project completion",
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "service_category": {
+          "default": "digital",
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "created_from": {
+          "default": "general",
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "jobs": {
+      "required": [
+        "id",
+        "title"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "title": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "description": {
+          "format": "text",
+          "type": "string"
+        },
+        "client_id": {
+          "description": "Note:\nThis is a Foreign Key to `clients.id`.<fk table='clients' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "assigned_bdm_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.id`.<fk table='users' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "assigned_recruiter_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.id`.<fk table='users' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "location": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "experience_min": {
+          "format": "integer",
+          "type": "integer"
+        },
+        "experience_max": {
+          "format": "integer",
+          "type": "integer"
+        },
+        "salary_min": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "salary_max": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "status": {
+          "default": "open",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "clients": {
+      "required": [
+        "id",
+        "company_name"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "company_name": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "industry": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "location": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "hr_contact_person": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "phone": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "email": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "credit_period": {
+          "default": 30,
+          "format": "integer",
+          "type": "integer"
+        },
+        "pricing_model": {
+          "default": "per_hire",
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "commission_percentage": {
+          "default": 8.33,
+          "format": "numeric",
+          "type": "number"
+        },
+        "mou_status": {
+          "default": "drafted",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "mou_start_date": {
+          "format": "date",
+          "type": "string"
+        },
+        "mou_expiry_date": {
+          "format": "date",
+          "type": "string"
+        },
+        "assigned_bdm_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.id`.<fk table='users' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "candidates": {
+      "required": [
+        "id",
+        "name",
+        "email",
+        "phone"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "name": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "email": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "phone": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "current_company": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "current_position": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "experience_years": {
+          "format": "integer",
+          "type": "integer"
+        },
+        "skills": {
+          "format": "text[]",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "resume_url": {
+          "format": "text",
+          "type": "string"
+        },
+        "status": {
+          "default": "active",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "recruiters": {
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "user_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.id`.<fk table='users' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "specialization": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "experience_years": {
+          "format": "integer",
+          "type": "integer"
+        },
+        "location": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "submissions": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "interviews": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "offers": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "joinings": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "active_jobs": {
+          "default": 0,
+          "format": "integer",
+          "type": "integer"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "invoices": {
+      "required": [
+        "id",
+        "invoice_number",
+        "client_id",
+        "amount",
+        "due_date"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "invoice_number": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "client_id": {
+          "description": "Note:\nThis is a Foreign Key to `clients.id`.<fk table='clients' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "amount": {
+          "format": "numeric",
+          "type": "number"
+        },
+        "status": {
+          "default": "pending",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "due_date": {
+          "format": "date",
+          "type": "string"
+        },
+        "paid_date": {
+          "format": "date",
+          "type": "string"
+        },
+        "description": {
+          "format": "text",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "users": {
+      "required": [
+        "id",
+        "name",
+        "email",
+        "phone",
+        "role"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "name": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "email": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "phone": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "role": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "status": {
+          "default": "active",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "avatar_url": {
+          "format": "text",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "follow_ups": {
+      "required": [
+        "id",
+        "title",
+        "type",
+        "due_date"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "title": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "description": {
+          "format": "text",
+          "type": "string"
+        },
+        "type": {
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "due_date": {
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "completed": {
+          "default": false,
+          "format": "boolean",
+          "type": "boolean"
+        },
+        "assigned_bdm_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.id`.<fk table='users' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "client_id": {
+          "description": "Note:\nThis is a Foreign Key to `clients.id`.<fk table='clients' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "lead_id": {
+          "description": "Note:\nThis is a Foreign Key to `leads.id`.<fk table='leads' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "job_id": {
+          "description": "Note:\nThis is a Foreign Key to `job_requirements.id`.<fk table='job_requirements' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "system_config": {
+      "required": [
+        "id",
+        "key"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "key": {
+          "format": "character varying",
+          "maxLength": 100,
+          "type": "string"
+        },
+        "value": {
+          "format": "text",
+          "type": "string"
+        },
+        "description": {
+          "format": "text",
+          "type": "string"
+        },
+        "category": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "is_active": {
+          "default": true,
+          "format": "boolean",
+          "type": "boolean"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "updated_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "alerts": {
+      "required": [
+        "id",
+        "type",
+        "title",
+        "message"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "type": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "title": {
+          "format": "character varying",
+          "maxLength": 255,
+          "type": "string"
+        },
+        "message": {
+          "format": "text",
+          "type": "string"
+        },
+        "severity": {
+          "default": "info",
+          "format": "character varying",
+          "maxLength": 20,
+          "type": "string"
+        },
+        "read": {
+          "default": false,
+          "format": "boolean",
+          "type": "boolean"
+        },
+        "related_entity_id": {
+          "format": "uuid",
+          "type": "string"
+        },
+        "related_entity_type": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "audit_logs": {
+      "required": [
+        "id",
+        "action",
+        "module"
+      ],
+      "properties": {
+        "id": {
+          "default": "extensions.uuid_generate_v4()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "user_id": {
+          "description": "Note:\nThis is a Foreign Key to `users.id`.<fk table='users' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "action": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "module": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "entity_id": {
+          "format": "uuid",
+          "type": "string"
+        },
+        "entity_type": {
+          "format": "character varying",
+          "maxLength": 50,
+          "type": "string"
+        },
+        "old_values": {
+          "format": "jsonb"
+        },
+        "new_values": {
+          "format": "jsonb"
+        },
+        "ip_address": {
+          "format": "inet",
+          "type": "string"
+        },
+        "user_agent": {
+          "format": "text",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "parameters": {
+    "preferParams": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "in": "header",
+      "type": "string"
+    },
+    "preferReturn": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "return=representation",
+        "return=minimal",
+        "return=none"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferCount": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "count=none"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferPost": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "return=representation",
+        "return=minimal",
+        "return=none",
+        "resolution=ignore-duplicates",
+        "resolution=merge-duplicates"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "select": {
+      "name": "select",
+      "description": "Filtering Columns",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "on_conflict": {
+      "name": "on_conflict",
+      "description": "On Conflict",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "order": {
+      "name": "order",
+      "description": "Ordering",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "range": {
+      "name": "Range",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "header",
+      "type": "string"
+    },
+    "rangeUnit": {
+      "name": "Range-Unit",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "default": "items",
+      "in": "header",
+      "type": "string"
+    },
+    "offset": {
+      "name": "offset",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "limit": {
+      "name": "limit",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.job_requirements": {
+      "name": "job_requirements",
+      "description": "job_requirements",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/job_requirements"
+      }
+    },
+    "rowFilter.job_requirements.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.client_id": {
+      "name": "client_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.title": {
+      "name": "title",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.description": {
+      "name": "description",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.positions": {
+      "name": "positions",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.salary": {
+      "name": "salary",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.location": {
+      "name": "location",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.experience": {
+      "name": "experience",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.skills": {
+      "name": "skills",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.assigned_recruiter_id": {
+      "name": "assigned_recruiter_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.candidates_submitted": {
+      "name": "candidates_submitted",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.interviews_scheduled": {
+      "name": "interviews_scheduled",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.offers": {
+      "name": "offers",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.joinings": {
+      "name": "joinings",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.job_requirements.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.commission_rules": {
+      "name": "commission_rules",
+      "description": "commission_rules",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/commission_rules"
+      }
+    },
+    "rowFilter.commission_rules.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.commission_rules.bdm_role": {
+      "name": "bdm_role",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.commission_rules.min_revenue": {
+      "name": "min_revenue",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.commission_rules.max_revenue": {
+      "name": "max_revenue",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.commission_rules.commission_rate": {
+      "name": "commission_rate",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.commission_rules.is_active": {
+      "name": "is_active",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.commission_rules.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.commission_rules.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.leads": {
+      "name": "leads",
+      "description": "leads",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/leads"
+      }
+    },
+    "rowFilter.leads.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.company_name": {
+      "name": "company_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.industry": {
+      "name": "industry",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.location": {
+      "name": "location",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.hr_contact_person": {
+      "name": "hr_contact_person",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.phone": {
+      "name": "phone",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.email": {
+      "name": "email",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.assigned_bdm_id": {
+      "name": "assigned_bdm_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.source": {
+      "name": "source",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.notes": {
+      "name": "notes",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.service_type": {
+      "name": "service_type",
+      "description": "Type of service the lead is interested in (SEO, Digital Marketing, etc.)",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.budget": {
+      "name": "budget",
+      "description": "Estimated budget for the service",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.priority": {
+      "name": "priority",
+      "description": "Lead priority level for follow-up",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.preferred_contact_method": {
+      "name": "preferred_contact_method",
+      "description": "Preferred method of contact for the lead",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.expected_timeline": {
+      "name": "expected_timeline",
+      "description": "Expected timeline for project completion",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.service_category": {
+      "name": "service_category",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.leads.created_from": {
+      "name": "created_from",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.jobs": {
+      "name": "jobs",
+      "description": "jobs",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/jobs"
+      }
+    },
+    "rowFilter.jobs.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.title": {
+      "name": "title",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.description": {
+      "name": "description",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.client_id": {
+      "name": "client_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.assigned_bdm_id": {
+      "name": "assigned_bdm_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.assigned_recruiter_id": {
+      "name": "assigned_recruiter_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.location": {
+      "name": "location",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.experience_min": {
+      "name": "experience_min",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.experience_max": {
+      "name": "experience_max",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.salary_min": {
+      "name": "salary_min",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.salary_max": {
+      "name": "salary_max",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.jobs.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.clients": {
+      "name": "clients",
+      "description": "clients",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/clients"
+      }
+    },
+    "rowFilter.clients.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.company_name": {
+      "name": "company_name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.industry": {
+      "name": "industry",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.location": {
+      "name": "location",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.hr_contact_person": {
+      "name": "hr_contact_person",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.phone": {
+      "name": "phone",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.email": {
+      "name": "email",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.credit_period": {
+      "name": "credit_period",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.pricing_model": {
+      "name": "pricing_model",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.commission_percentage": {
+      "name": "commission_percentage",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.mou_status": {
+      "name": "mou_status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.mou_start_date": {
+      "name": "mou_start_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.mou_expiry_date": {
+      "name": "mou_expiry_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.assigned_bdm_id": {
+      "name": "assigned_bdm_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clients.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.candidates": {
+      "name": "candidates",
+      "description": "candidates",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/candidates"
+      }
+    },
+    "rowFilter.candidates.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.name": {
+      "name": "name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.email": {
+      "name": "email",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.phone": {
+      "name": "phone",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.current_company": {
+      "name": "current_company",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.current_position": {
+      "name": "current_position",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.experience_years": {
+      "name": "experience_years",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.skills": {
+      "name": "skills",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.resume_url": {
+      "name": "resume_url",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.candidates.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.recruiters": {
+      "name": "recruiters",
+      "description": "recruiters",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/recruiters"
+      }
+    },
+    "rowFilter.recruiters.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.user_id": {
+      "name": "user_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.specialization": {
+      "name": "specialization",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.experience_years": {
+      "name": "experience_years",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.location": {
+      "name": "location",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.submissions": {
+      "name": "submissions",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.interviews": {
+      "name": "interviews",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.offers": {
+      "name": "offers",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.joinings": {
+      "name": "joinings",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.active_jobs": {
+      "name": "active_jobs",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.recruiters.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.invoices": {
+      "name": "invoices",
+      "description": "invoices",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/invoices"
+      }
+    },
+    "rowFilter.invoices.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.invoice_number": {
+      "name": "invoice_number",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.client_id": {
+      "name": "client_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.amount": {
+      "name": "amount",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.due_date": {
+      "name": "due_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.paid_date": {
+      "name": "paid_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.description": {
+      "name": "description",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.invoices.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.users": {
+      "name": "users",
+      "description": "users",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/users"
+      }
+    },
+    "rowFilter.users.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.name": {
+      "name": "name",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.email": {
+      "name": "email",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.phone": {
+      "name": "phone",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.role": {
+      "name": "role",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.status": {
+      "name": "status",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.avatar_url": {
+      "name": "avatar_url",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.follow_ups": {
+      "name": "follow_ups",
+      "description": "follow_ups",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/follow_ups"
+      }
+    },
+    "rowFilter.follow_ups.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.title": {
+      "name": "title",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.description": {
+      "name": "description",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.type": {
+      "name": "type",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.due_date": {
+      "name": "due_date",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.completed": {
+      "name": "completed",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.assigned_bdm_id": {
+      "name": "assigned_bdm_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.client_id": {
+      "name": "client_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.lead_id": {
+      "name": "lead_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.job_id": {
+      "name": "job_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.follow_ups.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.system_config": {
+      "name": "system_config",
+      "description": "system_config",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/system_config"
+      }
+    },
+    "rowFilter.system_config.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.system_config.key": {
+      "name": "key",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.system_config.value": {
+      "name": "value",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.system_config.description": {
+      "name": "description",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.system_config.category": {
+      "name": "category",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.system_config.is_active": {
+      "name": "is_active",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.system_config.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.system_config.updated_at": {
+      "name": "updated_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.alerts": {
+      "name": "alerts",
+      "description": "alerts",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/alerts"
+      }
+    },
+    "rowFilter.alerts.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.alerts.type": {
+      "name": "type",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.alerts.title": {
+      "name": "title",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.alerts.message": {
+      "name": "message",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.alerts.severity": {
+      "name": "severity",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.alerts.read": {
+      "name": "read",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.alerts.related_entity_id": {
+      "name": "related_entity_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.alerts.related_entity_type": {
+      "name": "related_entity_type",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.alerts.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.audit_logs": {
+      "name": "audit_logs",
+      "description": "audit_logs",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/audit_logs"
+      }
+    },
+    "rowFilter.audit_logs.id": {
+      "name": "id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.user_id": {
+      "name": "user_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.action": {
+      "name": "action",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.module": {
+      "name": "module",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.entity_id": {
+      "name": "entity_id",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.entity_type": {
+      "name": "entity_type",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.old_values": {
+      "name": "old_values",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.new_values": {
+      "name": "new_values",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.ip_address": {
+      "name": "ip_address",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.user_agent": {
+      "name": "user_agent",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.audit_logs.created_at": {
+      "name": "created_at",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    }
+  },
+  "externalDocs": {
+    "description": "PostgREST Documentation",
+    "url": "https://postgrest.org/en/v14/references/api.html"
+  }
+}

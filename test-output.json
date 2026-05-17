@@ -1,0 +1,38 @@
+{
+  "clients": {
+    "code": "42501",
+    "details": null,
+    "hint": null,
+    "message": "new row violates row-level security policy for table \"clients\""
+  },
+  "jobs": {
+    "code": "42501",
+    "details": null,
+    "hint": null,
+    "message": "new row violates row-level security policy for table \"job_requirements\""
+  },
+  "leads": [
+    {
+      "id": "2f49d34d-4d74-4ffc-8ebf-fc9ca1a2386b",
+      "company_name": "Lead Test Corp4",
+      "industry": "Fintech",
+      "location": "London",
+      "hr_contact_person": "Jane Test",
+      "phone": "0987654321",
+      "email": "lead4@example.com",
+      "status": "new",
+      "assigned_bdm_id": null,
+      "source": null,
+      "notes": null,
+      "created_at": "2026-03-03T09:32:51.245216+00:00",
+      "updated_at": "2026-03-03T09:32:51.245216+00:00",
+      "service_type": "SEO",
+      "budget": null,
+      "priority": "medium",
+      "preferred_contact_method": "email",
+      "expected_timeline": null,
+      "service_category": "digital",
+      "created_from": "general"
+    }
+  ]
+}
